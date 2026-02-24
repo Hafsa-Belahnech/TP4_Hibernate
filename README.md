@@ -4,7 +4,8 @@ Les requêtes SQL générées par Hibernate pour chaque stratégie
 Les messages indiquant la création réussie des entités   
 Les résultats des requêtes polymorphiques
 
-# Digramme de classe pour représenter les classes, les associations et les cardinalités:  
+# Digrammes de classe:
+> Pour représenter les classes et associations : 
 <img width="472" height="601" alt="image" src="https://github.com/user-attachments/assets/08dba9cf-e016-41ee-bcc6-eb3aa57460f6" />
 <img width="624" height="595" alt="image" src="https://github.com/user-attachments/assets/484d6389-6580-4ad6-b657-f97d355cb7d0" />
 <img width="549" height="602" alt="image" src="https://github.com/user-attachments/assets/08cef8fa-09fd-4caa-93c5-23308c839bf0" />
